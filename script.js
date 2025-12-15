@@ -15,6 +15,7 @@ document.addEventListener("keydown", function (e) {
     if (!gameRunning) return;
     if (e.key === "ArrowLeft" && carX > 0) {
         carX -= 20;
+        car.style.left = carX + "px";
     }
     else if (e.key === "ArrowRight" && carX < 260) {
         carX += 20;
@@ -88,3 +89,6 @@ function endGame() {
     gameRunning = false;
     alert("Game Over. Your final score is: " + score);
 }
+
+let levelStorage = document.getElementById("level");
+let scoreStorage = document.getElementById("score");
